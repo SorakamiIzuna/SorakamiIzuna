@@ -23,7 +23,7 @@
 
 <br/>
 
-<h2 align="center">💼 About Me</h2>
+<h2 align="center">About Me</h2>
 
 <h3>Welcome to my GitHub! I'm Hoang Tuan Anh — a Junior Developer working on ERP systems and AI applications (AI Agents).</h3>
 
@@ -35,7 +35,7 @@ I focus on building reliable backend services, enterprise business workflows, an
 
 <br/>
 
-<h2 align="center">🛠️ Skills &amp; Technologies</h2>
+<h2 align="center">Skills &amp; Technologies</h2>
 
 - **Focus Areas:** ERP Systems, AI Applications, AI Agents, Backend & Full-Stack Development
 - **Programming Languages:** JavaScript, Python, C#, Go, Java, Kotlin, C++
