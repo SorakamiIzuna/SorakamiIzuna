@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 42" width="880" height="42" role="img" aria-label="Building ERP workflows, backend APIs, and AI Agents">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 42" width="880" height="42" role="img" aria-label="Building ERP modules, GPS fleet dispatch, Voice AI, and AI Agents">
   <style>
     .typing {
       font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
@@ -50,16 +50,16 @@
 
   <!-- Line 1 -->
   <g class="g1">
-    <text x="440" y="26" text-anchor="middle" class="typing t1">&#62;_ Building ERP workflows with .NET, DevExpress &amp; SQL <tspan class="cur">|</tspan></text>
+    <text x="440" y="26" text-anchor="middle" class="typing t1">&#62;_ Building ERP modules &amp; GPS fleet dispatch systems <tspan class="cur">|</tspan></text>
   </g>
 
   <!-- Line 2 -->
   <g class="g2">
-    <text x="440" y="26" text-anchor="middle" class="typing t2">&#62;_ Developing AI Agents &amp; LLM automation with Python <tspan class="cur">|</tspan></text>
+    <text x="440" y="26" text-anchor="middle" class="typing t2">&#62;_ Crafting Voice AI, exercise generators &amp; AI Agents <tspan class="cur">|</tspan></text>
   </g>
 
   <!-- Line 3 -->
   <g class="g3">
-    <text x="440" y="26" text-anchor="middle" class="typing t3">&#62;_ Scaling backend APIs with FastAPI, Node.js &amp; Docker <tspan class="cur">|</tspan></text>
+    <text x="440" y="26" text-anchor="middle" class="typing t3">&#62;_ Shipping full-stack APIs with .NET, FastAPI &amp; Docker <tspan class="cur">|</tspan></text>
   </g>
 </svg>

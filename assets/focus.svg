@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 172" width="880" height="172" role="img" aria-label="ERP and AI Agent Engineering Focus">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 172" width="880" height="172" role="img" aria-label="Systems and AI Engineering Pillars">
   <defs>
     <linearGradient id="focusBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0d1422"/>
@@ -52,9 +52,9 @@
     <path d="M28,9 L30.2,14.8 L36,17 L30.2,19.2 L28,25 L25.8,19.2 L20,17 L25.8,14.8 Z" fill="#fef08a"/>
   </g>
 
-  <text x="114" y="76" class="font-sans" font-size="27" font-weight="900" letter-spacing="0.4" fill="#facc15">ERP &amp; AI AGENT</text>
-  <text x="114" y="101" class="font-sans" font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#e2e8f0">ENGINEERING FOCUS</text>
-  <text x="114" y="123" class="font-sans" font-size="12.5" font-weight="500" fill="#94a3b8">Connecting enterprise data with intelligent agents</text>
+  <text x="114" y="76" class="font-sans" font-size="27" font-weight="900" letter-spacing="0.4" fill="#facc15">SYSTEMS &amp; AI</text>
+  <text x="114" y="101" class="font-sans" font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#e2e8f0">ENGINEERING PILLARS</text>
+  <text x="114" y="123" class="font-sans" font-size="12.5" font-weight="500" fill="#94a3b8">From ERP &amp; fleet dispatch to voice &amp; agentic AI</text>
 
   <!-- Right Column: 3 Highlight Stack Rows -->
   <g class="font-sans" font-size="13">
@@ -62,27 +62,27 @@
     <rect x="444" y="22" width="408" height="36" rx="8" fill="#080d16" stroke="#1e293b" stroke-width="1"/>
     <circle cx="464" cy="40" r="4.5" fill="#22c55e"/>
     <text x="480" y="44.5">
-      <tspan font-weight="700" fill="#f1f5f9">ERP Systems</tspan>
+      <tspan font-weight="700" fill="#f1f5f9">ERP &amp; Logistics</tspan>
       <tspan fill="#475569">  &#183;  </tspan>
-      <tspan fill="#94a3b8">.NET, WinForm, DevExpress, SQL Server</tspan>
+      <tspan fill="#94a3b8">.NET, WinForm, GPS Dispatch, SQL</tspan>
     </text>
 
     <!-- Row 2 -->
     <rect x="444" y="68" width="408" height="36" rx="8" fill="#080d16" stroke="#1e293b" stroke-width="1"/>
     <circle cx="464" cy="86" r="4.5" fill="#3b82f6"/>
     <text x="480" y="90.5">
-      <tspan font-weight="700" fill="#f1f5f9">Backend &amp; APIs</tspan>
+      <tspan font-weight="700" fill="#f1f5f9">Applied AI &amp; Voice</tspan>
       <tspan fill="#475569">  &#183;  </tspan>
-      <tspan fill="#94a3b8">FastAPI, Node.js, Express, PostgreSQL</tspan>
+      <tspan fill="#94a3b8">Agents, Speech AI, Python, LLM</tspan>
     </text>
 
     <!-- Row 3 -->
     <rect x="444" y="114" width="408" height="36" rx="8" fill="#080d16" stroke="#1e293b" stroke-width="1"/>
     <circle cx="464" cy="132" r="4.5" fill="#eab308"/>
     <text x="480" y="136.5">
-      <tspan font-weight="700" fill="#f1f5f9">AI Agents &amp; Cloud</tspan>
+      <tspan font-weight="700" fill="#f1f5f9">Backend &amp; Cloud</tspan>
       <tspan fill="#475569">  &#183;  </tspan>
-      <tspan fill="#94a3b8">Python, LLM Workflows, Docker, AWS</tspan>
+      <tspan fill="#94a3b8">FastAPI, Node.js, React, Docker, AWS</tspan>
     </text>
   </g>
 </svg>
