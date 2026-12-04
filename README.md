@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Hoang Tuan Anh — Junior Developer (ERP Systems & AI Agents)" width="100%" />
+<img src="./assets/hero.svg" alt="Hoang Tuan Anh - Junior Developer (ERP Systems & AI Agents)" width="100%" />
 
 <br/>
 
