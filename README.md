@@ -23,9 +23,9 @@
 
 <br/>
 
-<h3 align="center">💼 About Me</h3>
+<h2 align="center">💼 About Me</h2>
 
-Welcome to my GitHub! I'm **Hoang Tuan Anh**, a **Junior Developer** working on **ERP systems** and **AI applications (AI Agents)**.
+<h3>Welcome to my GitHub! I'm Hoang Tuan Anh — a Junior Developer working on ERP systems and AI applications (AI Agents).</h3>
 
 I focus on building reliable backend services, enterprise business workflows, and intelligent agent-driven tools that automate real-world operations.
 
@@ -33,17 +33,17 @@ I focus on building reliable backend services, enterprise business workflows, an
 - **Engineering Mindset:** Combining structured business logic with modern LLM automation to ship practical, scalable software.
 - **Beyond Code:** I enjoy exploring new frameworks, reading books, and playing games.
 
-<h3 align="center">🛠️ Skills &amp; Technologies</h3>
+<br/>
 
-| Category | Technologies |
-| :--- | :--- |
-| **Focus Areas** | ERP Systems, AI Applications, AI Agents, Backend & Full-Stack Development |
-| **Languages** | JavaScript, Python, C#, Go, Java, Kotlin, C++ |
-| **Backend & Desktop** | .NET, WinForm, FastAPI, Node.js, Express |
-| **Frontend & UI** | React, DevExpress, Gio, HTML, CSS |
-| **Databases** | SQL Server, PostgreSQL, MongoDB, Firebase |
-| **DevOps & Tools** | Docker, AWS Cloud Platforms, Postman, UV, WSL, Nmap, Metasploit |
+<h2 align="center">🛠️ Skills &amp; Technologies</h2>
 
-<p align="center">
-  <sub>⭐️ Feel free to explore my repositories and connect with me!</sub>
-</p>
+- **Focus Areas:** ERP Systems, AI Applications, AI Agents, Backend & Full-Stack Development
+- **Programming Languages:** JavaScript, Python, C#, Go, Java, Kotlin, C++
+- **Backend & Desktop:** .NET, WinForm, FastAPI, Node.js, Express
+- **Frontend & UI:** React, DevExpress, Gio, HTML, CSS
+- **Databases:** SQL Server, PostgreSQL, MongoDB, Firebase
+- **DevOps & Tools:** Docker, AWS Cloud Platforms, Postman, UV, WSL, Nmap, Metasploit
+
+<br/>
+
+<h3 align="center">⭐️ Feel free to explore my repositories and connect with me!</h3>
