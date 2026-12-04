@@ -11,7 +11,7 @@
 <p>
   <img src="https://img.shields.io/badge/ERP_%26_Logistics-16A34A?style=for-the-badge&logo=databricks&logoColor=white" alt="ERP and Logistics" />
   <img src="https://img.shields.io/badge/Applied_AI_%26_Agents-2563EB?style=for-the-badge&logo=probot&logoColor=white" alt="Applied AI and Agents" />
-  <img src="https://img.shields.io/badge/.NET_%C2%B7_C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET and C#" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET and C#" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Node_%C2%B7_React-18181B?style=for-the-badge&logo=nodedotjs&logoColor=68A063" alt="Node.js and React" />
   <img src="https://img.shields.io/badge/SQL_%C2%B7_Docker-D97706?style=for-the-badge&logo=docker&logoColor=white" alt="SQL and Docker" />
