@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 172" width="880" height="172" role="img" aria-label="ERP and AI Agent Engineering Focus">
+  <defs>
+    <linearGradient id="focusBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1422"/>
+      <stop offset="100%" stop-color="#0a101b"/>
+    </linearGradient>
+
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="50%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+
+    <linearGradient id="goldEmblem" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="45%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+
+    <radialGradient id="goldGlow" cx="10%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#eab308" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#ca8a04" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0d1422" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="focusClip">
+      <rect x="1" y="1" width="878" height="170" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Card Body -->
+  <g clip-path="url(#focusClip)">
+    <rect x="1" y="1" width="878" height="170" rx="14" fill="url(#focusBg)"/>
+    <!-- Smooth warm left glow -->
+    <rect x="1" y="1" width="878" height="170" fill="url(#goldGlow)"/>
+    <!-- Left Gold Accent Bar -->
+    <rect x="1" y="1" width="6" height="170" fill="url(#goldAccent)"/>
+  </g>
+  <rect x="1" y="1" width="878" height="170" rx="14" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Left Column: Emblem + Headline -->
+  <g transform="translate(38, 56)">
+    <!-- Isometric ERP Core + AI Spark Icon -->
+    <polygon points="28,2 54,16 54,44 28,58 2,44 2,16" fill="#1e1b10" stroke="url(#goldEmblem)" stroke-width="2.2"/>
+    <polyline points="2,16 28,30 54,16" fill="none" stroke="url(#goldEmblem)" stroke-width="2"/>
+    <line x1="28" y1="30" x2="28" y2="58" stroke="url(#goldEmblem)" stroke-width="2"/>
+    <!-- AI Star Spark on top face -->
+    <path d="M28,9 L30.2,14.8 L36,17 L30.2,19.2 L28,25 L25.8,19.2 L20,17 L25.8,14.8 Z" fill="#fef08a"/>
+  </g>
+
+  <text x="114" y="76" class="font-sans" font-size="27" font-weight="900" letter-spacing="0.4" fill="#facc15">ERP &amp; AI AGENT</text>
+  <text x="114" y="101" class="font-sans" font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#e2e8f0">ENGINEERING FOCUS</text>
+  <text x="114" y="123" class="font-sans" font-size="12.5" font-weight="500" fill="#94a3b8">Connecting enterprise data with intelligent agents</text>
+
+  <!-- Right Column: 3 Highlight Stack Rows -->
+  <g class="font-sans" font-size="13">
+    <!-- Row 1 -->
+    <rect x="444" y="22" width="408" height="36" rx="8" fill="#080d16" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="464" cy="40" r="4.5" fill="#22c55e"/>
+    <text x="480" y="44.5">
+      <tspan font-weight="700" fill="#f1f5f9">ERP Systems</tspan>
+      <tspan fill="#475569">  &#183;  </tspan>
+      <tspan fill="#94a3b8">.NET, WinForm, DevExpress, SQL Server</tspan>
+    </text>
+
+    <!-- Row 2 -->
+    <rect x="444" y="68" width="408" height="36" rx="8" fill="#080d16" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="464" cy="86" r="4.5" fill="#3b82f6"/>
+    <text x="480" y="90.5">
+      <tspan font-weight="700" fill="#f1f5f9">Backend &amp; APIs</tspan>
+      <tspan fill="#475569">  &#183;  </tspan>
+      <tspan fill="#94a3b8">FastAPI, Node.js, Express, PostgreSQL</tspan>
+    </text>
+
+    <!-- Row 3 -->
+    <rect x="444" y="114" width="408" height="36" rx="8" fill="#080d16" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="464" cy="132" r="4.5" fill="#eab308"/>
+    <text x="480" y="136.5">
+      <tspan font-weight="700" fill="#f1f5f9">AI Agents &amp; Cloud</tspan>
+      <tspan fill="#475569">  &#183;  </tspan>
+      <tspan fill="#94a3b8">Python, LLM Workflows, Docker, AWS</tspan>
+    </text>
+  </g>
+</svg>

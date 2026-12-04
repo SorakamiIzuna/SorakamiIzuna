@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 156" width="880" height="156" role="img" aria-label="Junior ERP and AI Agent Developer status and core technologies">
+  <defs>
+    <linearGradient id="cardBorderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.85"/>
+      <stop offset="48%" stop-color="#06b6d4" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="innerFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1219"/>
+      <stop offset="55%" stop-color="#0a1019"/>
+      <stop offset="100%" stop-color="#0e1120"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace; }
+    @keyframes eqPulse1 {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(0.55); }
+    }
+    @keyframes eqPulse2 {
+      0%, 100% { transform: scaleY(0.62); }
+      50% { transform: scaleY(1.05); }
+    }
+    .eq1 { transform-box: fill-box; transform-origin: bottom; animation: eqPulse1 2.2s ease-in-out infinite; }
+    .eq2 { transform-box: fill-box; transform-origin: bottom; animation: eqPulse2 2.6s ease-in-out infinite; }
+    .eq3 { transform-box: fill-box; transform-origin: bottom; animation: eqPulse1 1.9s ease-in-out infinite; }
+    .eq4 { transform-box: fill-box; transform-origin: bottom; animation: eqPulse2 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- Main Card -->
+  <rect x="1.5" y="1.5" width="877" height="153" rx="14" fill="url(#innerFill)" stroke="url(#cardBorderGrad)" stroke-width="1.6"/>
+
+  <!-- Status Row -->
+  <circle cx="38" cy="34" r="7" fill="#22c55e" fill-opacity="0.22"/>
+  <circle cx="38" cy="34" r="4.5" fill="#22c55e"/>
+  <text x="54" y="38.5" class="font-sans" font-size="12" font-weight="700" letter-spacing="0.9">
+    <tspan fill="#4ade80">BUILDING ERP &amp; AI</tspan>
+    <tspan fill="#64748b" font-weight="500" letter-spacing="0.2">  &#183;  backend &#183; desktop &#183; agent workflows</tspan>
+  </text>
+
+  <!-- Role Title -->
+  <text x="32" y="76" class="font-sans" font-size="25" font-weight="800" letter-spacing="-0.3" fill="#f8fafc">Junior ERP &amp; AI Agent Developer</text>
+
+  <!-- Tech Pill Badges -->
+  <g class="font-sans" font-size="11.5" font-weight="600">
+    <!-- Green Pill -->
+    <rect x="32" y="98" width="154" height="28" rx="14" fill="#06281e" stroke="#166534" stroke-width="1"/>
+    <text x="109" y="116" text-anchor="middle" fill="#4ade80">ERP Business Systems</text>
+
+    <!-- Blue Pill -->
+    <rect x="196" y="98" width="166" height="28" rx="14" fill="#0c1e3a" stroke="#1d4ed8" stroke-width="1"/>
+    <text x="279" y="116" text-anchor="middle" fill="#60a5fa">.NET &#183; FastAPI &#183; Node.js</text>
+
+    <!-- Purple Pill -->
+    <rect x="372" y="98" width="156" height="28" rx="14" fill="#1d1136" stroke="#6d28d9" stroke-width="1"/>
+    <text x="450" y="116" text-anchor="middle" fill="#a78bfa">AI Agents &#183; LLM Tools</text>
+
+    <!-- Amber Pill -->
+    <rect x="538" y="98" width="166" height="28" rx="14" fill="#261907" stroke="#b45309" stroke-width="1"/>
+    <text x="621" y="116" text-anchor="middle" fill="#fbbf24">SQL Server &#183; PostgreSQL</text>
+  </g>
+
+  <!-- Right Side Equalizer Visual + Handle -->
+  <g>
+    <rect class="eq1" x="748" y="56" width="6" height="32" rx="3" fill="#22c55e"/>
+    <rect class="eq2" x="760" y="42" width="6" height="46" rx="3" fill="#10b981"/>
+    <rect class="eq3" x="772" y="64" width="6" height="24" rx="3" fill="#06b6d4"/>
+    <rect class="eq4" x="784" y="48" width="6" height="40" rx="3" fill="#3b82f6"/>
+    <rect class="eq1" x="796" y="58" width="6" height="30" rx="3" fill="#6366f1"/>
+    <rect class="eq2" x="808" y="46" width="6" height="42" rx="3" fill="#a855f7"/>
+
+    <text x="781" y="116" text-anchor="middle" class="font-mono" font-size="11.5" fill="#64748b">@SorakamiIzuna</text>
+  </g>
+</svg>

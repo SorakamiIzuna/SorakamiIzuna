@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" role="img" aria-label="Hoang Tuan Anh - Junior Developer specializing in ERP Systems and AI Agents">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071310"/>
+      <stop offset="55%" stop-color="#081115"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="24%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#0d9488" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#071310" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="84%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#0e7490" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16a34a" stop-opacity="0.55"/>
+      <stop offset="22%" stop-color="#22c55e" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#14b8a6" stop-opacity="0.95"/>
+      <stop offset="68%" stop-color="#06b6d4" stop-opacity="0.95"/>
+      <stop offset="86%" stop-color="#3b82f6" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.40"/>
+    </linearGradient>
+
+    <pattern id="gridPattern" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#14b8a6" stroke-width="0.6" stroke-opacity="0.055"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="238" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.88); }
+    }
+    @keyframes waveBreathA {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(0.72); }
+    }
+    @keyframes waveBreathB {
+      0%, 100% { transform: scaleY(0.78); }
+      50% { transform: scaleY(1.08); }
+    }
+    .dot-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDot 2.4s ease-in-out infinite;
+    }
+    .bar-a {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: waveBreathA 3.2s ease-in-out infinite;
+    }
+    .bar-b {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: waveBreathB 3.6s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Card Background & Glows -->
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="878" height="238" rx="16" fill="url(#bgGrad)"/>
+    <rect x="1" y="1" width="878" height="238" fill="url(#gridPattern)"/>
+    <rect x="1" y="1" width="878" height="238" fill="url(#glowLeft)"/>
+    <rect x="1" y="1" width="878" height="238" fill="url(#glowRight)"/>
+  </g>
+  <rect x="1" y="1" width="878" height="238" rx="16" fill="none" stroke="#183831" stroke-width="1.2"/>
+
+  <!-- Top Left Status Pill -->
+  <g>
+    <rect x="32" y="24" width="122" height="24" rx="12" fill="#06281e" stroke="#10b981" stroke-opacity="0.5" stroke-width="1"/>
+    <circle cx="46" cy="36" r="6" fill="#22c55e" fill-opacity="0.22"/>
+    <circle class="dot-pulse" cx="46" cy="36" r="3.8" fill="#22c55e"/>
+    <text x="58" y="39.8" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#4ade80">JUNIOR DEV</text>
+  </g>
+
+  <!-- Top Right Architecture Pipeline -->
+  <text x="846" y="40" text-anchor="end" class="font-mono" font-size="11.5" font-weight="500" letter-spacing="0.5" fill="#94a3b8" opacity="0.85">DATA  &#8594;  ERP  &#8594;  LLM  &#8594;  AI AGENT</text>
+
+  <!-- Name & Subtitle -->
+  <text x="32" y="102" class="font-sans" font-size="43" font-weight="800" letter-spacing="-0.8" fill="#f8fafc">Hoang Tuan Anh</text>
+  <text x="32" y="130" class="font-sans" font-size="14.5" font-weight="500" fill="#94a3b8">Junior Developer  &#183;  ERP Systems  &#183;  AI Agent Applications</text>
+
+  <!-- Bottom Signal Waveform (center y = 186) -->
+  <g fill="url(#waveGrad)">
+    <rect class="bar-a" x="32" y="182" width="4" height="8" rx="2"/>
+    <rect class="bar-b" x="41" y="179" width="4" height="14" rx="2"/>
+    <rect class="bar-a" x="50" y="176" width="4" height="20" rx="2"/>
+    <rect class="bar-b" x="59" y="180" width="4" height="12" rx="2"/>
+    <rect class="bar-a" x="68" y="173" width="4" height="26" rx="2"/>
+    <rect class="bar-b" x="77" y="177" width="4" height="18" rx="2"/>
+    <rect class="bar-a" x="86" y="170" width="4" height="32" rx="2"/>
+    <rect class="bar-b" x="95" y="166" width="4" height="40" rx="2"/>
+    <rect class="bar-a" x="104" y="174" width="4" height="24" rx="2"/>
+    <rect class="bar-b" x="113" y="168" width="4" height="36" rx="2"/>
+    <rect class="bar-a" x="122" y="175" width="4" height="22" rx="2"/>
+    <rect class="bar-b" x="131" y="179" width="4" height="14" rx="2"/>
+    <rect class="bar-a" x="140" y="171" width="4" height="30" rx="2"/>
+    <rect class="bar-b" x="149" y="165" width="4" height="42" rx="2"/>
+    <rect class="bar-a" x="158" y="172" width="4" height="28" rx="2"/>
+    <rect class="bar-b" x="167" y="167" width="4" height="38" rx="2"/>
+    <rect class="bar-a" x="176" y="176" width="4" height="20" rx="2"/>
+    <rect class="bar-b" x="185" y="170" width="4" height="32" rx="2"/>
+    <rect class="bar-a" x="194" y="163" width="4" height="46" rx="2"/>
+    <rect class="bar-b" x="203" y="169" width="4" height="34" rx="2"/>
+    <rect class="bar-a" x="212" y="174" width="4" height="24" rx="2"/>
+    <rect class="bar-b" x="221" y="166" width="4" height="40" rx="2"/>
+    <rect class="bar-a" x="230" y="160" width="4" height="52" rx="2"/>
+    <rect class="bar-b" x="239" y="168" width="4" height="36" rx="2"/>
+    <rect class="bar-a" x="248" y="173" width="4" height="26" rx="2"/>
+    <rect class="bar-b" x="257" y="164" width="4" height="44" rx="2"/>
+    <rect class="bar-a" x="266" y="169" width="4" height="34" rx="2"/>
+    <rect class="bar-b" x="275" y="176" width="4" height="20" rx="2"/>
+    <rect class="bar-a" x="284" y="167" width="4" height="38" rx="2"/>
+    <rect class="bar-b" x="293" y="161" width="4" height="50" rx="2"/>
+    <rect class="bar-a" x="302" y="165" width="4" height="42" rx="2"/>
+    <rect class="bar-b" x="311" y="172" width="4" height="28" rx="2"/>
+    <rect class="bar-a" x="320" y="168" width="4" height="36" rx="2"/>
+    <rect class="bar-b" x="329" y="159" width="4" height="54" rx="2"/>
+    <rect class="bar-a" x="338" y="164" width="4" height="44" rx="2"/>
+    <rect class="bar-b" x="347" y="171" width="4" height="30" rx="2"/>
+    <rect class="bar-a" x="356" y="175" width="4" height="22" rx="2"/>
+    <rect class="bar-b" x="365" y="167" width="4" height="38" rx="2"/>
+    <rect class="bar-a" x="374" y="160" width="4" height="52" rx="2"/>
+    <rect class="bar-b" x="383" y="166" width="4" height="40" rx="2"/>
+    <rect class="bar-a" x="392" y="173" width="4" height="26" rx="2"/>
+    <rect class="bar-b" x="401" y="169" width="4" height="34" rx="2"/>
+    <rect class="bar-a" x="410" y="162" width="4" height="48" rx="2"/>
+    <rect class="bar-b" x="419" y="158" width="4" height="56" rx="2"/>
+    <rect class="bar-a" x="428" y="165" width="4" height="42" rx="2"/>
+    <rect class="bar-b" x="437" y="171" width="4" height="30" rx="2"/>
+    <rect class="bar-a" x="446" y="164" width="4" height="44" rx="2"/>
+    <rect class="bar-b" x="455" y="159" width="4" height="54" rx="2"/>
+    <rect class="bar-a" x="464" y="167" width="4" height="38" rx="2"/>
+    <rect class="bar-b" x="473" y="174" width="4" height="24" rx="2"/>
+    <rect class="bar-a" x="482" y="168" width="4" height="36" rx="2"/>
+    <rect class="bar-b" x="491" y="161" width="4" height="50" rx="2"/>
+    <rect class="bar-a" x="500" y="166" width="4" height="40" rx="2"/>
+    <rect class="bar-b" x="509" y="172" width="4" height="28" rx="2"/>
+    <rect class="bar-a" x="518" y="164" width="4" height="44" rx="2"/>
+    <rect class="bar-b" x="527" y="158" width="4" height="56" rx="2"/>
+    <rect class="bar-a" x="536" y="163" width="4" height="46" rx="2"/>
+    <rect class="bar-b" x="545" y="170" width="4" height="32" rx="2"/>
+    <rect class="bar-a" x="554" y="175" width="4" height="22" rx="2"/>
+    <rect class="bar-b" x="563" y="167" width="4" height="38" rx="2"/>
+    <rect class="bar-a" x="572" y="160" width="4" height="52" rx="2"/>
+    <rect class="bar-b" x="581" y="166" width="4" height="40" rx="2"/>
+    <rect class="bar-a" x="590" y="172" width="4" height="28" rx="2"/>
+    <rect class="bar-b" x="599" y="165" width="4" height="42" rx="2"/>
+    <rect class="bar-a" x="608" y="169" width="4" height="34" rx="2"/>
+    <rect class="bar-b" x="617" y="176" width="4" height="20" rx="2"/>
+    <rect class="bar-a" x="626" y="168" width="4" height="36" rx="2"/>
+    <rect class="bar-b" x="635" y="162" width="4" height="48" rx="2"/>
+    <rect class="bar-a" x="644" y="167" width="4" height="38" rx="2"/>
+    <rect class="bar-b" x="653" y="173" width="4" height="26" rx="2"/>
+    <rect class="bar-a" x="662" y="165" width="4" height="42" rx="2"/>
+    <rect class="bar-b" x="671" y="170" width="4" height="32" rx="2"/>
+    <rect class="bar-a" x="680" y="177" width="4" height="18" rx="2"/>
+    <rect class="bar-b" x="689" y="171" width="4" height="30" rx="2"/>
+    <rect class="bar-a" x="698" y="166" width="4" height="40" rx="2"/>
+    <rect class="bar-b" x="707" y="172" width="4" height="28" rx="2"/>
+    <rect class="bar-a" x="716" y="176" width="4" height="20" rx="2"/>
+    <rect class="bar-b" x="725" y="169" width="4" height="34" rx="2"/>
+    <rect class="bar-a" x="734" y="174" width="4" height="24" rx="2"/>
+    <rect class="bar-b" x="743" y="178" width="4" height="16" rx="2"/>
+    <rect class="bar-a" x="752" y="172" width="4" height="28" rx="2"/>
+    <rect class="bar-b" x="761" y="176" width="4" height="20" rx="2"/>
+    <rect class="bar-a" x="770" y="180" width="4" height="12" rx="2"/>
+    <rect class="bar-b" x="779" y="175" width="4" height="22" rx="2"/>
+    <rect class="bar-a" x="788" y="178" width="4" height="16" rx="2"/>
+    <rect class="bar-b" x="797" y="181" width="4" height="10" rx="2"/>
+    <rect class="bar-a" x="806" y="177" width="4" height="18" rx="2"/>
+    <rect class="bar-b" x="815" y="180" width="4" height="12" rx="2"/>
+    <rect class="bar-a" x="824" y="182" width="4" height="8" rx="2"/>
+    <rect class="bar-b" x="833" y="183" width="4" height="6" rx="2"/>
+    <rect class="bar-a" x="842" y="184" width="4" height="4" rx="2"/>
+  </g>
+</svg>
